@@ -5,6 +5,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 
+## [1.8.1] - 2026-12-01
+### Changed
+- Requires `com.unity.services.core` 1.19.1 or newer.
+
 ## [1.8.0] - 2026-11-05
 ### Added
 - Added Unity services CLI commands for Deployment, available when com.unity.pipeline is installed:
